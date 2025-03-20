@@ -1,141 +1,148 @@
-==========================
-Welcome to the `ditadocs` Wiki
-==========================
+=========================================
+DITADocs Documentation Portal
+=========================================
 
-`ditadocs` is a **DITA-based documentation automation framework** that integrates with **GitHub Actions, CI/CD, and GitHub Pages**. It provides a modular and scalable approach to managing technical documentation.
+**DITADocs** is a **modular DITA-based documentation automation framework** designed for enterprise-grade CI/CD pipelines.  
+It integrates **GitHub Actions**, **Jekyll**, and **multi-format outputs** for professional documentation workflows.
 
-Table of Contents
-=================
+.. contents::
+   :depth: 3
+   :local:
 
-- `Introduction`_
-- `Getting Started`_
-    - `Installation`_
-    - `Building Documentation`_
-- `Repository Structure`_
-- `Features`_
-- `Usage`_
-    - `Generating Documentation`_
-    - `Deploying to GitHub Pages`_
-- `Contributing`_
-- `FAQs`_
-- `License`_
+------------------------------------------------------
+📌 Overview
+------------------------------------------------------
+DITADocs enables scalable, automated, and structured documentation workflows, ensuring:
+✔ **DITA-compliant** structured authoring  
+✔ **Multi-format publishing** (HTML, PDF, ePub)  
+✔ **CI/CD automation** with **GitHub Actions**  
+✔ **GitHub Pages integration** for hosted docs  
+✔ **npm package integration** for extended automation  
 
-Introduction
-============
-**Why use `ditadocs`?**
+------------------------------------------------------
+📦 Installation Guide
+------------------------------------------------------
 
-- Automates **DITA documentation builds** using GitHub Actions.
-- Supports **multi-format output** (HTML, PDF, and more).
-- Uses **Jekyll for static site deployment**.
-- **npm package integration** for reusable documentation tooling.
+Clone the repository:
 
-Getting Started
-===============
-
-Installation
-------------
-Clone the repository::
+.. code-block:: bash
 
     git clone https://github.com/timedilationv2/ditadocs.git
     cd ditadocs
     npm install
 
-Building Documentation
-----------------------
-Run the build script::
+Build the documentation:
+
+.. code-block:: bash
 
     ./build.sh
 
-Generated files will be available in the ``output/`` folder.
+**Output directory:** ``output/``
 
-Repository Structure
-====================
+------------------------------------------------------
+📂 Repository Structure
+------------------------------------------------------
 
-+----------------------+---------------------------------------------+
-| Path                 | Description                                 |
-+======================+=============================================+
-| ``docs/``            | DITA documentation files (`.dita`, `.ditamap`) |
-+----------------------+---------------------------------------------+
-| ``examples/``        | Example scripts showcasing `ditadocs` usage.|
-+----------------------+---------------------------------------------+
-| ``tests/``           | Unit tests for validation.                 |
-+----------------------+---------------------------------------------+
-| ``lib/``             | Additional libraries for automation.       |
-+----------------------+---------------------------------------------+
-| ``.github/workflows/`` | GitHub Actions for automated builds.      |
-+----------------------+---------------------------------------------+
-| ``package.json``     | npm package configuration.                  |
-+----------------------+---------------------------------------------+
-| ``README.md``        | Overview of the project.                    |
-+----------------------+---------------------------------------------+
-| ``LICENSE``          | MIT License file.                           |
-+----------------------+---------------------------------------------+
+.. list-table::
+   :widths: 25 75
+   :header-rows: 1
 
-Features
-========
+   * - **Path**
+     - **Description**
+   * - ``docs/``
+     - **Primary DITA documentation** (DITA topics, maps)
+   * - ``examples/``
+     - Sample scripts showcasing `DITADocs` usage
+   * - ``tests/``
+     - Automated tests for validation
+   * - ``lib/``
+     - Libraries for API integrations and automation
+   * - ``.github/workflows/``
+     - **GitHub Actions** for automated builds
+   * - ``package.json``
+     - **npm package metadata** and dependencies
+   * - ``README.md``
+     - General project overview
+   * - ``LICENSE``
+     - MIT License file
 
-+------------------+--------------------------------------------------+
-| Feature          | Description                                      |
-+==================+==================================================+
-| **DITA Support** | Handles structured DITA XML-based documentation.|
-+------------------+--------------------------------------------------+
-| **Automated Builds** | Uses **GitHub Actions** to auto-build and deploy docs.|
-+------------------+--------------------------------------------------+
-| **npm Package**  | Publishes `ditadocs` as an npm package.         |
-+------------------+--------------------------------------------------+
-| **Static Site Hosting** | GitHub Pages integration for documentation sites.|
-+------------------+--------------------------------------------------+
-| **Multi-Format Output** | Generates HTML, PDF, and other formats from DITA.|
-+------------------+--------------------------------------------------+
+------------------------------------------------------
+💡 Key Features
+------------------------------------------------------
 
-Usage
-=====
++------------------------+------------------------------------------------+
+| **Feature**           | **Description**                                |
++========================+================================================+
+| **DITA Support**      | Full **DITA XML** authoring & multi-format export |
++------------------------+------------------------------------------------+
+| **Automated Builds**  | CI/CD **GitHub Actions** for documentation processing |
++------------------------+------------------------------------------------+
+| **Static Hosting**    | Built-in **GitHub Pages** support for live docs |
++------------------------+------------------------------------------------+
+| **Package Support**   | `DITADocs` is available as an **npm package**  |
++------------------------+------------------------------------------------+
+| **Multi-Format Output** | Generate **HTML, PDF, ePub** from structured sources |
++------------------------+------------------------------------------------+
 
-Generating Documentation
-------------------------
-Run::
+------------------------------------------------------
+📖 Usage Guide
+------------------------------------------------------
+
+To build and deploy documentation:
+
+.. code-block:: bash
 
     ./build.sh
 
-This will process **DITA files** and output formatted documentation.
+This will process all **DITA XML** sources and generate structured documentation in ``output/``.
 
-Deploying to GitHub Pages
--------------------------
-To deploy the documentation site::
+To deploy the documentation site:
+
+.. code-block:: bash
 
     git push origin main
 
-GitHub Actions will handle the deployment.
+GitHub Actions will handle the **deployment process** automatically.
 
-Contributing
-============
+------------------------------------------------------
+🔗 Additional Resources
+------------------------------------------------------
 
-1. **Fork** the repository.  
-2. **Create a feature branch** (``git checkout -b feature-branch``).  
-3. **Make changes & test locally.**  
-4. **Submit a pull request with a clear description.**  
+- **GitHub Repository**: [`DITADocs Repo`](https://github.com/timedilationv2/ditadocs)
+- **API Reference**: [`DITADocs API Docs`](https://github.com/timedilationv2/ditadocs/wiki/API)
+- **Contributing Guide**: [`How to Contribute`](https://github.com/timedilationv2/ditadocs/blob/main/CONTRIBUTING.md)
+- **License Information**: [`MIT License`](https://github.com/timedilationv2/ditadocs/blob/main/LICENSE)
 
-For feature requests, `open an issue <https://github.com/timedilationv2/ditadocs/issues>`_.
+------------------------------------------------------
+📢 Contributing
+------------------------------------------------------
 
-FAQs
-====
-**Q: What formats does `ditadocs` support?**  
-A: It supports HTML, PDF, and other structured formats.
+**How to contribute:**
+1. **Fork** the repository.
+2. **Create a feature branch** (`git checkout -b feature-branch`).
+3. **Make improvements & test locally.**
+4. **Submit a pull request** with a clear summary.
 
-**Q: Can I integrate this into my CI/CD pipeline?**  
-A: Yes, it is designed for GitHub Actions automation.
+Issues and discussions: [`Open an issue`](https://github.com/timedilationv2/ditadocs/issues)
 
-License
-=======
-This project is licensed under the **MIT License**. See `LICENSE <LICENSE>`_ for details.
+------------------------------------------------------
+📜 License
+------------------------------------------------------
 
-How to Add This to Your GitHub Wiki
-===================================
+This project is licensed under the **MIT License**.  
+Refer to [`LICENSE`](https://github.com/timedilationv2/ditadocs/blob/main/LICENSE) for more details.
 
-1. **Go to your repository Wiki:**  
+------------------------------------------------------
+📄 How to Add This to Your Wiki?
+------------------------------------------------------
+
+1. **Go to your repository Wiki**:  
    - Navigate to `https://github.com/timedilationv2/ditadocs/wiki`
-   - Click **"Create the first page"** (if you haven’t already).  
-2. **Copy & Paste the reStructuredText Above.**  
-3. **Save it as the Wiki homepage.**  
+   - Click **"Create the first page"**  
+2. **Paste the reStructuredText Above**  
+3. **Save as the Wiki homepage**  
 
-This ensures a **professional, clean, and well-structured Wiki**.
+---
+
+### ✅ **This ensures a professional, structured, and corporate-styled Wiki.**  
+Let me know if you need further refinements.
