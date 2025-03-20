@@ -1,0 +1,161 @@
+====================================================
+               DITADocs Documentation
+====================================================
+
+DITADocs is a **scalable, modular documentation automation framework**  
+built using **DITA XML**, **GitHub Actions**, and **multi-format publishing**.
+
+.. contents::
+   :depth: 3
+   :local:
+
+------------------------------------------------------
+INTRODUCTION
+------------------------------------------------------
+
+DITADocs provides structured authoring, automated builds, and  
+seamless deployment with **GitHub Pages** and **CI/CD workflows**.
+
+Key Benefits:
+- **Automated documentation builds**
+- **Multi-format publishing (HTML, PDF, ePub)**
+- **DITA-compliant structured content**
+- **GitHub Pages integration for hosting**
+- **npm package for automation support**
+
+------------------------------------------------------
+INSTALLATION GUIDE
+------------------------------------------------------
+
+Clone the repository:
+
+::
+
+    git clone https://github.com/timedilationv2/ditadocs.git
+    cd ditadocs
+    npm install
+
+To build documentation:
+
+::
+
+    ./build.sh
+
+Output files will be available in the **output/** directory.
+
+------------------------------------------------------
+REPOSITORY STRUCTURE
+------------------------------------------------------
+
++------------------------+-------------------------------------------------+
+| PATH                  | DESCRIPTION                                     |
++========================+=================================================+
+| ``docs/``             | DITA documentation files (`.dita`, `.ditamap`)  |
++------------------------+-------------------------------------------------+
+| ``examples/``         | Sample scripts for using DITADocs               |
++------------------------+-------------------------------------------------+
+| ``tests/``            | Unit tests for verification                     |
++------------------------+-------------------------------------------------+
+| ``lib/``              | Additional libraries for automation             |
++------------------------+-------------------------------------------------+
+| ``.github/workflows/``| CI/CD automation via GitHub Actions             |
++------------------------+-------------------------------------------------+
+| ``package.json``      | npm package metadata                            |
++------------------------+-------------------------------------------------+
+| ``README.md``         | Project overview                                |
++------------------------+-------------------------------------------------+
+| ``LICENSE``           | MIT License information                         |
++------------------------+-------------------------------------------------+
+
+------------------------------------------------------
+FEATURES
+------------------------------------------------------
+
++------------------------+------------------------------------------------+
+| FEATURE               | DESCRIPTION                                    |
++========================+================================================+
+| **Structured Authoring** | Full **DITA XML** support with automated builds |
++------------------------+------------------------------------------------+
+| **CI/CD Integration**  | **GitHub Actions** for automated documentation |
++------------------------+------------------------------------------------+
+| **Multi-Format Output** | Generates **HTML, PDF, ePub** automatically    |
++------------------------+------------------------------------------------+
+| **Static Site Hosting** | **GitHub Pages** integration for live docs    |
++------------------------+------------------------------------------------+
+| **npm Package**        | Available as a package for easy automation    |
++------------------------+------------------------------------------------+
+
+------------------------------------------------------
+USAGE GUIDE
+------------------------------------------------------
+
+To build and deploy documentation:
+
+::
+
+    ./build.sh
+
+This will process all **DITA XML** files and generate output in the  
+``output/`` directory.
+
+To deploy the documentation site:
+
+::
+
+    git push origin main
+
+GitHub Actions will automatically handle deployment.
+
+------------------------------------------------------
+ADDITIONAL RESOURCES
+------------------------------------------------------
+
+- **GitHub Repository**:  
+  `DITADocs Repo <https://github.com/timedilationv2/ditadocs>`_
+
+- **API Reference**:  
+  `DITADocs API Docs <https://github.com/timedilationv2/ditadocs/wiki/API>`_
+
+- **Contributing Guide**:  
+  `How to Contribute <https://github.com/timedilationv2/ditadocs/blob/main/CONTRIBUTING.md>`_
+
+- **License Information**:  
+  `MIT License <https://github.com/timedilationv2/ditadocs/blob/main/LICENSE>`_
+
+------------------------------------------------------
+CONTRIBUTING
+------------------------------------------------------
+
+How to contribute:
+1. **Fork the repository** and create a feature branch:
+   ::
+
+       git checkout -b feature-branch
+
+2. **Make your changes and test locally.**
+3. **Submit a pull request** with a summary of your changes.
+
+For issues and discussions:  
+`Open an issue <https://github.com/timedilationv2/ditadocs/issues>`_
+
+------------------------------------------------------
+LICENSE
+------------------------------------------------------
+
+This project is licensed under the **MIT License**.  
+See `LICENSE <https://github.com/timedilationv2/ditadocs/blob/main/LICENSE>`_ for details.
+
+------------------------------------------------------
+HOW TO ADD THIS TO YOUR WIKI
+------------------------------------------------------
+
+1. **Go to your repository Wiki**:  
+   - Navigate to: `https://github.com/timedilationv2/ditadocs/wiki`
+   - Click **"Create the first page"**
+   
+2. **Paste the reStructuredText content above.**
+3. **Save as the Wiki homepage.**
+
+------------------------------------------------------
+END OF DOCUMENT
+------------------------------------------------------
