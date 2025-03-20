@@ -1,80 +1,39 @@
-======================================
-DITADocs Wiki Navigation
-======================================
+# DITADocs Wiki Navigation
 
-.. toctree::
-   :maxdepth: 1
-   :caption: Main Pages
-   :hidden:
+## Main Pages
+- [Home](Home)
+- [Features](Features)
+- [Installation](Installation)
+- [Usage Guide](Usage-Guide)
+- [API Reference](API-Reference)
+- [Repository Structure](Repository-Structure)
+- [Package Info](Package-Info)
+- [Contributing](Contributing)
+- [License](License)
 
-   Home <Home>
-   Features <Features>
-   Installation <Installation>
-   Usage Guide <Usage-Guide>
-   API Reference <API-Reference>
-   Contributing <Contributing>
-   License <License>
+## Repository Overview
+| Section                 | Description |
+|-------------------------|-------------|
+| [Home](Home)            | Overview of the project |
+| [Features](Features)    | Core functionality |
+| [Installation](Installation) | Setup instructions |
+| [Usage Guide](Usage-Guide) | How to use the system |
+| [API Reference](API-Reference) | Technical documentation |
+| [Repository Structure](Repository-Structure) | Folder and file breakdown |
+| [Package Info](Package-Info) | Details on the npm package |
+| [Contributing](Contributing) | Guidelines for contributions |
+| [License](License) | Licensing terms |
 
---------------------------------------
-Main Pages
---------------------------------------
+## Development and Deployment
+- [CI/CD Pipeline](CI-CD-Pipeline)
+- [GitHub Actions Workflow](GitHub-Actions-Workflow)
+- [Publishing to GitHub Pages](Publishing-GitHub-Pages)
+- [Automating Documentation Builds](Automating-Docs)
 
-- `Home <Home>`_
-- `Features <Features>`_
-- `Installation <Installation>`_
-- `Usage Guide <Usage-Guide>`_
-- `API Reference <API-Reference>`_
-- `Repository Structure <Repository-Structure>`_
-- `Package Info <Package-Info>`_
-- `Contributing <Contributing>`_
-- `License <License>`_
+## Additional Resources
+- [Project Repository](https://github.com/timedilationv2/ditadocs)
+- [Issues & Bug Reports](https://github.com/timedilationv2/ditadocs/issues)
+- [Pull Requests](https://github.com/timedilationv2/ditadocs/pulls)
 
---------------------------------------
-Repository Overview
---------------------------------------
-
-+----------------------------+------------------------------------------------+
-| Section                    | Description                                    |
-+============================+================================================+
-| `Home <Home>`_             | Overview of the DITADocs Project               |
-+----------------------------+------------------------------------------------+
-| `Features <Features>`_      | Core features of DITADocs                      |
-+----------------------------+------------------------------------------------+
-| `Installation <Installation>`_ | Step-by-step setup guide                     |
-+----------------------------+------------------------------------------------+
-| `Usage Guide <Usage-Guide>`_ | How to use and build the documentation        |
-+----------------------------+------------------------------------------------+
-| `API Reference <API-Reference>`_ | Detailed API specifications               |
-+----------------------------+------------------------------------------------+
-| `Repository Structure <Repository-Structure>`_ | Folder and file breakdown  |
-+----------------------------+------------------------------------------------+
-| `Package Info <Package-Info>`_ | npm package details and installation       |
-+----------------------------+------------------------------------------------+
-| `Contributing <Contributing>`_ | How to contribute to this project          |
-+----------------------------+------------------------------------------------+
-| `License <License>`_        | Licensing and usage terms                      |
-+----------------------------+------------------------------------------------+
-
---------------------------------------
-Development and Deployment
---------------------------------------
-
-- `CI/CD Pipeline <CI-CD-Pipeline>`_
-- `GitHub Actions Workflow <GitHub-Actions-Workflow>`_
-- `Publishing to GitHub Pages <Publishing-GitHub-Pages>`_
-- `Automating Documentation Builds <Automating-Docs>`_
-
---------------------------------------
-Additional Resources
---------------------------------------
-
-- `Project Repository <https://github.com/timedilationv2/ditadocs>`_
-- `Issues & Bug Reports <https://github.com/timedilationv2/ditadocs/issues>`_
-- `Pull Requests <https://github.com/timedilationv2/ditadocs/pulls>`_
-
---------------------------------------
-License
---------------------------------------
-
-This project is licensed under the **MIT License**.  
-See `License <License>`_ for details.
+## License
+This project is licensed under the **MIT License**. See [License](License) for details.
